@@ -1,0 +1,4 @@
+[
+  {"question": "Replace with a question about your document", "expected": ["exact fact or keyword from the answer"]},
+  {"question": "Add 30-50 of these, with answers you verified by hand", "expected": ["keyword"]}
+]
